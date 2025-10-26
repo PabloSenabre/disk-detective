@@ -1,0 +1,58 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "disk-detective",
+  "title": "Disk Detective",
+  "description": "Analiza y optimiza el uso de tu espacio en disco con estilo 🔍",
+  "icon": "command-icon.png",
+  "author": "pablosenabre",
+  "categories": [
+    "Productivity",
+    "System",
+    "Developer Tools"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "analyze-disk",
+      "title": "Analyze Disk Usage",
+      "subtitle": "Disk Detective",
+      "description": "Encuentra los archivos y carpetas que más espacio ocupan",
+      "mode": "view"
+    },
+    {
+      "name": "quick-clean",
+      "title": "Quick Clean",
+      "subtitle": "Disk Detective",
+      "description": "Limpieza rápida de archivos comunes (node_modules, cache, etc.)",
+      "mode": "view"
+    },
+    {
+      "name": "disk-overview",
+      "title": "Disk Overview",
+      "subtitle": "Disk Detective",
+      "description": "Vista general del estado de tus discos",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.83.2",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "20.8.10",
+    "@types/react": "18.3.3",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
+
